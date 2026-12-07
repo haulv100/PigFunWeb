@@ -1,0 +1,40 @@
+---
+import { mediaUrl, transformMediaUrl, type MediaTransformOptions } from '../lib/media';
+
+interface Props {
+  src: string;
+  alt: string;
+  width?: number;
+  height?: number;
+  class?: string;
+  loading?: 'lazy' | 'eager';
+  decoding?: 'async' | 'auto' | 'sync';
+  sizes?: string;
+  transform?: MediaTransformOptions;
+}
+
+const {
+  src,
+  alt,
+  width,
+  height,
+  class: className = '',
+  loading = 'lazy',
+  decoding = 'async',
+  sizes,
+  transform,
+} = Astro.props;
+
+const resolved = transform ? transformMediaUrl(src, transform) : mediaUrl(src);
+---
+
+<img
+  src={resolved}
+  alt={alt}
+  width={width}
+  height={height}
+  loading={loading}
+  decoding={decoding}
+  sizes={sizes}
+  class={className}
+/>

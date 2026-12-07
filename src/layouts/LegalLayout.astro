@@ -1,0 +1,85 @@
+---
+import BaseLayout from './BaseLayout.astro';
+
+interface Props {
+  title: string;
+  description: string;
+  heading: string;
+}
+
+const { title, description, heading } = Astro.props;
+---
+
+<BaseLayout title={title} description={description}>
+  <section class="section-pad !pt-16 sm:!pt-20">
+    <div class="content-width max-w-3xl">
+      <p class="eyebrow">Legal</p>
+      <h1 class="display-title mt-4 text-3xl sm:text-4xl lg:text-5xl">{heading}</h1>
+      <article class="legal-prose mt-10">
+        <slot />
+      </article>
+    </div>
+  </section>
+</BaseLayout>
+
+<style is:global>
+  .legal-prose {
+    color: rgba(232, 244, 255, 0.75);
+    font-size: 0.975rem;
+    line-height: 1.7;
+  }
+
+  .legal-prose :where(h2) {
+    margin-top: 2.25rem;
+    margin-bottom: 0.75rem;
+    font-family: Syne, ui-sans-serif, system-ui, sans-serif;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #e8f4ff;
+  }
+
+  .legal-prose :where(h3) {
+    margin-top: 1.5rem;
+    margin-bottom: 0.5rem;
+    font-family: Syne, ui-sans-serif, system-ui, sans-serif;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #e8f4ff;
+  }
+
+  .legal-prose :where(p) {
+    margin: 0.75rem 0;
+  }
+
+  .legal-prose :where(ul, ol) {
+    margin: 0.75rem 0;
+    padding-left: 1.25rem;
+  }
+
+  .legal-prose :where(li) {
+    margin: 0.35rem 0;
+  }
+
+  .legal-prose :where(ul) {
+    list-style: disc;
+  }
+
+  .legal-prose :where(ol) {
+    list-style: decimal;
+  }
+
+  .legal-prose :where(a) {
+    color: #ffd400;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
+  .legal-prose :where(a:hover) {
+    color: #3dd6f5;
+  }
+
+  .legal-prose :where(strong) {
+    color: rgba(232, 244, 255, 0.92);
+    font-weight: 600;
+  }
+</style>

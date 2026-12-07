@@ -1,0 +1,41 @@
+---
+import MediaImage from './MediaImage.astro';
+import { studio } from '../data/studio';
+import { contact } from '../data/contact';
+
+const year = new Date().getFullYear();
+const mailto = `mailto:${contact.email}`;
+---
+
+<footer class="border-t border-white/5 bg-navy-deep/90">
+  <div class="content-width section-pad !py-12 flex flex-col gap-10 sm:flex-row sm:items-end sm:justify-between">
+    <div class="max-w-md">
+      <div class="flex items-center gap-3">
+        <MediaImage
+          src="/images/pigfun-mascot.png"
+          alt=""
+          width={48}
+          height={48}
+          class="h-10 w-10 object-contain"
+        />
+        <p class="font-display text-lg font-bold text-foam">{studio.name}</p>
+      </div>
+      <p class="mt-3 text-sm text-foam/60 leading-relaxed">{studio.tagline}</p>
+      <p class="mt-3 text-sm text-foam/45 leading-relaxed">{contact.address}</p>
+    </div>
+
+    <div class="flex flex-col gap-3 sm:items-end text-sm">
+      <nav class="flex flex-wrap gap-x-5 gap-y-2 font-display font-semibold text-foam/75" aria-label="Footer">
+        <a href="/" class="hover:text-brand-cyan transition">Home</a>
+        <a href="/games" class="hover:text-brand-cyan transition">Games</a>
+        <a href="/privacy-policy" class="hover:text-brand-cyan transition">Privacy Policy</a>
+        <a href="/term-of-service" class="hover:text-brand-cyan transition">Term of Service</a>
+        <a href="/data-deletion-instructions" class="hover:text-brand-cyan transition">Data Deletion</a>
+      </nav>
+      <a href={mailto} class="text-foam/55 hover:text-brand-yellow transition">
+        {contact.email}
+      </a>
+      <p class="text-foam/40">© {year} {studio.name}</p>
+    </div>
+  </div>
+</footer>

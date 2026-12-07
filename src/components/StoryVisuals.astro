@@ -1,0 +1,116 @@
+---
+import MediaImage from './MediaImage.astro';
+---
+
+<div class="relative mx-auto w-full max-w-xl lg:max-w-none" data-story-stage>
+  <!-- Horizon / sea atmosphere -->
+  <div
+    class="absolute inset-0 -z-10 rounded-[2rem] bg-gradient-to-b from-brand-blue/20 via-navy-soft/80 to-navy-deep overflow-hidden"
+    aria-hidden="true"
+  >
+    <div class="absolute inset-x-0 top-[18%] h-px bg-gradient-to-r from-transparent via-brand-cyan/40 to-transparent"></div>
+    <div class="absolute -bottom-8 inset-x-0 h-40 opacity-70">
+      <svg class="wave-layer absolute bottom-8 left-0 w-[200%] h-24 text-brand-blue/40" viewBox="0 0 1440 120" preserveAspectRatio="none">
+        <path fill="currentColor" d="M0,64 C240,112 480,16 720,64 C960,112 1200,16 1440,64 L1440,120 L0,120 Z"></path>
+      </svg>
+      <svg class="wave-layer absolute bottom-2 left-0 w-[200%] h-28 text-brand-cyan/25" viewBox="0 0 1440 120" preserveAspectRatio="none" style="animation-delay: -2s">
+        <path fill="currentColor" d="M0,48 C320,96 520,8 760,56 C1000,104 1200,24 1440,56 L1440,120 L0,120 Z"></path>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Route map line -->
+  <svg
+    class="pointer-events-none absolute left-[8%] top-[12%] hidden h-[70%] w-[35%] text-brand-cyan/35 sm:block"
+    viewBox="0 0 120 220"
+    fill="none"
+    aria-hidden="true"
+  >
+    <path
+      d="M20 20 C40 50, 10 80, 35 110 C60 140, 20 170, 55 200"
+      stroke="currentColor"
+      stroke-width="2"
+      stroke-dasharray="6 8"
+      stroke-linecap="round"
+    ></path>
+    <circle cx="20" cy="20" r="4" fill="#FFD400"></circle>
+    <circle cx="55" cy="200" r="4" fill="#3DD6F5"></circle>
+  </svg>
+
+  <!-- Compass -->
+  <div
+    class="absolute right-[6%] top-[10%] hidden h-16 w-16 items-center justify-center rounded-full border border-brand-yellow/40 bg-navy-deep/50 text-brand-yellow sm:flex"
+    aria-hidden="true"
+  >
+    <svg viewBox="0 0 64 64" class="h-10 w-10">
+      <circle cx="32" cy="32" r="28" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.5"></circle>
+      <path d="M32 10 L36 32 L32 54 L28 32 Z" fill="#FFD400" opacity="0.9"></path>
+      <path d="M32 10 L28 32 L32 54 L36 32 Z" fill="#1E5EFF" opacity="0.85"></path>
+      <circle cx="32" cy="32" r="3" fill="#E8F4FF"></circle>
+    </svg>
+  </div>
+
+  <!-- Small flag -->
+  <div class="absolute left-[12%] bottom-[22%] hidden sm:block" aria-hidden="true">
+    <svg width="36" height="44" viewBox="0 0 36 44" fill="none">
+      <path d="M6 4 V40" stroke="#E8F4FF" stroke-width="2" stroke-linecap="round"></path>
+      <path d="M8 6 H30 L24 14 L30 22 H8 V6 Z" fill="#FFD400"></path>
+    </svg>
+  </div>
+
+  <!-- Stars -->
+  <div class="pointer-events-none absolute inset-0" aria-hidden="true">
+    <span class="absolute left-[20%] top-[8%] h-1 w-1 rounded-full bg-foam/80"></span>
+    <span class="absolute right-[22%] top-[28%] h-1.5 w-1.5 rounded-full bg-brand-cyan/70"></span>
+    <span class="absolute left-[30%] top-[36%] h-1 w-1 rounded-full bg-brand-yellow/70"></span>
+  </div>
+
+  <div class="relative flex min-h-[22rem] items-end justify-center px-6 pb-8 pt-16 sm:min-h-[26rem] sm:pb-10 sm:pt-20">
+    <div class="mascot-float relative z-10 w-[70%] max-w-sm sm:w-[60%]">
+      <MediaImage
+        src="/images/pigfun-mascot.png"
+        alt="PigFun Studio mascot — a pink pig explorer with yellow scarf and goggles, the crew’s companion on the journey"
+        width={640}
+        height={640}
+        class="mx-auto h-auto w-full object-contain drop-shadow-[0_20px_40px_rgba(30,94,255,0.35)]"
+        loading="eager"
+      />
+    </div>
+  </div>
+</div>
+
+<style>
+  .wave-layer {
+    animation: wave-drift 12s linear infinite;
+  }
+
+  .mascot-float {
+    animation: float-y 5.5s ease-in-out infinite;
+  }
+
+  @keyframes wave-drift {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+
+  @keyframes float-y {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-10px);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .wave-layer,
+    .mascot-float {
+      animation: none;
+    }
+  }
+</style>

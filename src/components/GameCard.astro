@@ -1,0 +1,106 @@
+---
+import type { Game } from '../data/games';
+import MediaImage from './MediaImage.astro';
+
+interface Props {
+  game: Game;
+  showAttributionBadge?: boolean;
+}
+
+const { game, showAttributionBadge = true } = Astro.props;
+
+const statusStyles: Record<Game['status'], string> = {
+  'In development': 'bg-brand-blue/20 text-brand-cyan border-brand-cyan/30',
+  'Soft launch': 'bg-brand-yellow/15 text-brand-yellow border-brand-yellow/35',
+  Released: 'bg-emerald-400/15 text-emerald-300 border-emerald-300/30',
+};
+
+const attributionLabel =
+  game.attribution === 'pigfun' ? 'PigFun game' : 'Team experience';
+---
+
+<article
+  class:list={[
+    'reveal group flex flex-col overflow-hidden rounded-2xl border border-white/10 bg-white/[0.03]',
+    game.isPlaceholder && 'ring-1 ring-dashed ring-brand-yellow/30',
+  ]}
+>
+  <div class="relative aspect-[4/5] overflow-hidden bg-navy-soft">
+    <MediaImage
+      src={game.coverImage}
+      alt={game.coverAlt}
+      width={640}
+      height={800}
+      class="h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]"
+      sizes="(max-width: 768px) 100vw, 33vw"
+      transform={{ width: 640, fit: 'cover', format: 'auto' }}
+    />
+    <div class="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-navy-deep/90 to-transparent"></div>
+    <div class="absolute left-3 top-3 flex flex-wrap gap-2">
+      <span class:list={['rounded-md border px-2.5 py-1 text-xs font-semibold', statusStyles[game.status]]}>
+        {game.status}
+      </span>
+      {
+        showAttributionBadge && (
+          <span class="rounded-md border border-white/15 bg-navy-deep/70 px-2.5 py-1 text-xs font-semibold text-foam/85 backdrop-blur">
+            {attributionLabel}
+          </span>
+        )
+      }
+    </div>
+  </div>
+
+  <div class="flex flex-1 flex-col gap-3 p-5 sm:p-6">
+    <div>
+      <p class="text-xs font-semibold uppercase tracking-wider text-brand-cyan/80">{game.genre}</p>
+      <h3 class="mt-1 font-display text-xl font-bold text-foam">{game.title}</h3>
+      {game.rating && (
+        <p class="mt-1 text-sm tracking-widest text-brand-yellow" aria-label={`Rating ${game.rating}`}>
+          {game.rating}
+        </p>
+      )}
+    </div>
+    <p class="body-copy !text-sm !leading-relaxed flex-1">{game.description}</p>
+    <dl class="grid gap-2 text-sm">
+      <div class="flex gap-2">
+        <dt class="shrink-0 text-foam/45">Platforms</dt>
+        <dd class="text-foam/80">{game.platforms.join(' · ')}</dd>
+      </div>
+      <div class="flex gap-2">
+        <dt class="shrink-0 text-foam/45">Role</dt>
+        <dd class="text-foam/80">{game.contribution}</dd>
+      </div>
+      {
+        game.results && (
+          <div class="flex gap-2">
+            <dt class="shrink-0 text-foam/45">Results</dt>
+            <dd class="text-foam/80">{game.results}</dd>
+          </div>
+        )
+      }
+    </dl>
+    {
+      game.links && game.links.length > 0 && (
+        <ul class="mt-1 flex flex-wrap gap-3">
+          {game.links.map((link) => (
+            <li>
+              <a
+                href={link.href}
+                class="font-display text-sm font-semibold text-brand-yellow hover:underline"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {link.label}
+              </a>
+            </li>
+          ))}
+        </ul>
+      )
+    }
+    {
+      game.isPlaceholder && (
+        <p class="text-xs text-brand-yellow/80">Editable placeholder — replace before publish.</p>
+      )
+    }
+  </div>
+</article>

@@ -1,0 +1,165 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SectionHeading from '../components/SectionHeading.astro';
+import Cta from '../components/Cta.astro';
+import GameCard from '../components/GameCard.astro';
+import MediaImage from '../components/MediaImage.astro';
+import { studio } from '../data/studio';
+import { strengths } from '../data/strengths';
+import { pigfunGames } from '../data/games';
+import { contact } from '../data/contact';
+
+const mailto = `mailto:${contact.email}`;
+---
+
+<BaseLayout
+  title={`${studio.name} — ${studio.tagline}`}
+  description={studio.positioning}
+  ogImage="/images/hero-puzzle.jpg"
+>
+  <!-- Hero -->
+  <section class="relative min-h-[70vh] sm:min-h-[78vh] overflow-hidden flex items-center" data-hero>
+    <MediaImage
+      src="/images/hero-puzzle.jpg"
+      alt="Glowing puzzle pieces in orange, green, purple, and blue"
+      width={1920}
+      height={1200}
+      class="absolute inset-0 h-full w-full object-cover"
+      loading="eager"
+      transform={{ width: 1920, fit: 'cover', format: 'auto' }}
+    />
+    <div class="absolute inset-0 bg-gradient-to-b from-navy-deep/55 via-navy-deep/45 to-navy-deep" aria-hidden="true"></div>
+    <div class="relative content-width section-pad !pb-24 !pt-20 sm:!pt-28 text-center">
+      <h1
+        class="display-title mx-auto max-w-4xl text-5xl sm:text-6xl lg:text-7xl"
+        data-hero-item
+      >
+        We are <span class="text-gradient">{studio.shortName}</span>
+      </h1>
+      <p class="mt-6 mx-auto max-w-2xl body-copy text-xl sm:text-2xl !text-foam/90" data-hero-item>
+        {studio.tagline}
+      </p>
+      <div class="mt-10 flex flex-wrap justify-center gap-4" data-hero-item>
+        <Cta href={contact.playCtaHref} label={contact.playCtaLabel} />
+        <Cta href="#teams" label="Meet our teams" variant="secondary" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Meet our teams -->
+  <section id="teams" class="section-pad border-t border-white/5 bg-horizon/40">
+    <div class="content-width">
+      <SectionHeading
+        eyebrow="Teams"
+        title="Meet our teams"
+        description="The crews that build, ship, grow, and monetize our puzzle games."
+      />
+      <div class="mt-12 grid gap-5 sm:grid-cols-2">
+        {
+          strengths.map((item) => (
+            <article
+              class:list={[
+                'reveal overflow-hidden rounded-2xl border border-white/10 bg-white/[0.03]',
+                item.isPlaceholder && 'ring-1 ring-dashed ring-brand-yellow/25',
+              ]}
+            >
+              <MediaImage
+                src={item.image}
+                alt={item.imageAlt}
+                width={1000}
+                height={563}
+                class="aspect-[16/9] w-full object-cover"
+                sizes="(max-width: 640px) 100vw, 50vw"
+                transform={{ width: 1000, fit: 'cover', format: 'auto' }}
+              />
+              <div class="p-6 sm:p-7">
+                <h3 class="font-display text-xl font-bold text-foam">{item.title}</h3>
+                <p class="mt-2 text-xs font-semibold uppercase tracking-wider text-brand-cyan/80">
+                  {item.roles}
+                </p>
+                <p class="mt-3 body-copy !text-base">{item.description}</p>
+                {item.isPlaceholder && (
+                  <p class="mt-4 text-xs font-semibold uppercase tracking-wider text-brand-yellow/80">
+                    Editable placeholder
+                  </p>
+                )}
+              </div>
+            </article>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- Let's play -->
+  <section id="play" class="section-pad border-t border-white/5">
+    <div class="content-width">
+      <div class="reveal relative overflow-hidden rounded-3xl border border-brand-yellow/20 min-h-[280px] sm:min-h-[320px] flex items-center justify-center">
+        <MediaImage
+          src="/images/play-bg.jpg"
+          alt=""
+          width={1680}
+          height={1050}
+          class="absolute inset-0 h-full w-full object-cover object-bottom"
+          transform={{ width: 1680, fit: 'cover', format: 'auto' }}
+        />
+        <div class="absolute inset-0 bg-navy-deep/65" aria-hidden="true"></div>
+        <div class="relative z-10 px-6 py-12 sm:px-12 sm:py-16 text-center">
+          <h2 class="display-title text-3xl sm:text-4xl lg:text-5xl">Let's Play With Us</h2>
+          <p class="body-copy mx-auto mt-4 max-w-xl !text-foam/85">{studio.positioning}</p>
+          <div class="mt-8 flex justify-center">
+            <Cta href={contact.playCtaHref} label={contact.playCtaLabel} />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our games -->
+  <section id="games" class="section-pad border-t border-white/5">
+    <div class="content-width">
+      <SectionHeading
+        eyebrow="Our games"
+        title="Our games"
+        description={studio.positioning}
+      />
+      <div class="mt-12 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+        {pigfunGames.map((game) => <GameCard game={game} showAttributionBadge={false} />)}
+      </div>
+      <div class="reveal mt-10">
+        <Cta href="/games" label="View all games" variant="secondary" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section-pad border-t border-white/5">
+    <div class="content-width">
+      <div class="reveal relative overflow-hidden rounded-3xl border border-brand-cyan/20 bg-gradient-to-br from-brand-blue/25 via-navy-soft to-navy-deep px-6 py-12 sm:px-12 sm:py-16">
+        <div
+          class="pointer-events-none absolute -right-10 top-0 h-40 w-40 rounded-full bg-brand-yellow/15 blur-3xl"
+          aria-hidden="true"
+        >
+        </div>
+        <p class="eyebrow">{contact.eyebrow}</p>
+        <h2 class="display-title mt-4 text-3xl sm:text-4xl lg:text-5xl">{contact.title}</h2>
+        <div class="mt-8 grid gap-8 sm:grid-cols-2">
+          <div>
+            <h3 class="font-display text-lg font-bold text-foam">{contact.companyName}</h3>
+            <p class="mt-2 body-copy !text-base max-w-sm">{contact.address}</p>
+          </div>
+          <div>
+            <h3 class="font-display text-lg font-bold text-foam">Mail to us</h3>
+            <p class="mt-2 font-display text-lg font-semibold text-brand-yellow">
+              {contact.email}
+            </p>
+            <p class="mt-3 body-copy !text-base">{contact.description}</p>
+          </div>
+        </div>
+        <div class="mt-8">
+          <Cta href={mailto} label={contact.ctaLabel} />
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

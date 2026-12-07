@@ -1,0 +1,31 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Cta from '../components/Cta.astro';
+import MediaImage from '../components/MediaImage.astro';
+---
+
+<BaseLayout
+  title="Page not found — PigFun Studio"
+  description="This page drifted off the chart. Head back to PigFun Studio."
+>
+  <section class="section-pad">
+    <div class="content-width flex flex-col items-center text-center">
+      <MediaImage
+        src="/images/pigfun-mascot.png"
+        alt="PigFun mascot looking curious"
+        width={220}
+        height={220}
+        class="h-40 w-40 object-contain sm:h-48 sm:w-48"
+      />
+      <p class="eyebrow mt-8">404</p>
+      <h1 class="display-title mt-3 text-4xl sm:text-5xl">Off the chart</h1>
+      <p class="body-copy mt-4 max-w-md">
+        This route isn’t on our map. Let’s sail back to familiar waters.
+      </p>
+      <div class="mt-8 flex flex-wrap justify-center gap-4">
+        <Cta href="/" label="Back home" />
+        <Cta href="/games" label="Explore games" variant="secondary" />
+      </div>
+    </div>
+  </section>
+</BaseLayout>

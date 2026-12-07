@@ -1,0 +1,102 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-navy: #0a1628;
+    --color-navy-deep: #06101c;
+    --color-navy-soft: #12233a;
+    --color-blue: #1e5eff;
+    --color-cyan: #3dd6f5;
+    --color-yellow: #ffd400;
+    --color-pink: #ffb6c8;
+    --color-foam: #e8f4ff;
+    --color-ink: #0b1a2b;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  body {
+    @apply bg-navy-deep text-foam font-sans antialiased;
+    background-image:
+      radial-gradient(ellipse 90% 50% at 10% -10%, rgba(30, 94, 255, 0.22), transparent 55%),
+      radial-gradient(ellipse 70% 40% at 100% 0%, rgba(61, 214, 245, 0.1), transparent 50%),
+      linear-gradient(180deg, #06101c 0%, #0a1628 100%);
+    background-attachment: fixed;
+    min-height: 100vh;
+  }
+
+  ::selection {
+    background: rgba(255, 212, 0, 0.35);
+    color: #06101c;
+  }
+}
+
+@layer components {
+  .section-pad {
+    @apply px-5 sm:px-8 lg:px-12 py-20 sm:py-28;
+  }
+
+  .content-width {
+    @apply mx-auto w-full max-w-content;
+  }
+
+  .eyebrow {
+    @apply font-display text-xs sm:text-sm tracking-[0.22em] uppercase text-brand-cyan/90;
+  }
+
+  .display-title {
+    @apply font-display font-bold tracking-tight text-foam text-balance;
+  }
+
+  .body-copy {
+    @apply text-foam/75 text-base sm:text-lg leading-relaxed text-pretty;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-brand-yellow px-5 py-3 font-display font-semibold text-navy-deep transition hover:brightness-105 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-cyan;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-foam/20 bg-white/5 px-5 py-3 font-display font-semibold text-foam backdrop-blur-sm transition hover:border-brand-cyan/50 hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-cyan;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+
+  .js-ready .reveal {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+
+  .js-ready .reveal.is-visible {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(120deg, #e8f4ff 0%, #3dd6f5 45%, #ffd400 100%);
+  }
+}

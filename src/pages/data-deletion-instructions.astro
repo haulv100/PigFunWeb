@@ -1,0 +1,17 @@
+---
+import LegalLayout from '../layouts/LegalLayout.astro';
+import { Content } from '../data/legal/data-deletion.md';
+import { contact } from '../data/contact';
+---
+
+<LegalLayout
+  title="Data Deletion Instructions — PigFun Studio"
+  description="How to request deletion of your PigFun Studio game account data and Facebook app activities."
+  heading="Data Deletion Instructions"
+>
+  <Content />
+  <p class="mt-8">
+    Prefer email? Reach us at
+    <a href={`mailto:${contact.email}`}>{contact.email}</a>.
+  </p>
+</LegalLayout>
