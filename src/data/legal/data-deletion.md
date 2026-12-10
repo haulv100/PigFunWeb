@@ -18,4 +18,4 @@ If you would like to request a copy of your game account data, follow these simp
 
 Please note that response time can take up to 7 days and the processing of account deletion issues can take up to 30 days.
 
-For assistance, email [ceo@pigfunstudio.com](mailto:ceo@pigfunstudio.com).
+For assistance, email [Contact@PigFunStudio.com](mailto:Contact@PigFunStudio.com).

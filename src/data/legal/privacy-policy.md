@@ -195,7 +195,7 @@ These additional provisions for California consumers apply only to individuals w
 
 ### Right to Know and Right to Delete.
 
-For any of the personal information described above, you can request to know what personal information we collected, disclosed, used and sold, and request that we delete your personal information at any time. To exercise your right to know and right to deletion, please submit a request by emailing ceo@pigfunstudio.com with the subject line “California Rights Request”. We will need to verify your identity before processing your request. In order to verify your identity, we will generally require the matching of sufficient information you provide us to the information we maintain about you in our systems. In certain circumstances, we may decline a request to exercise the right to know and right to deletion, particularly where we are unable to verify your identity.
+For any of the personal information described above, you can request to know what personal information we collected, disclosed, used and sold, and request that we delete your personal information at any time. To exercise your right to know and right to deletion, please submit a request by emailing Contact@PigFunStudio.com with the subject line “California Rights Request”. We will need to verify your identity before processing your request. In order to verify your identity, we will generally require the matching of sufficient information you provide us to the information we maintain about you in our systems. In certain circumstances, we may decline a request to exercise the right to know and right to deletion, particularly where we are unable to verify your identity.
 
 Upon verification of your request, we will delete (and direct our service providers to delete) your personal information from our records, unless retaining the information is necessary for us or our service providers to complete the transaction with you, detect security incidents or fraud, fixing errors, exercise free speech or another right provided by law, comply with legal obligations, or other internal and lawful uses.
 
@@ -205,7 +205,7 @@ CCPA gives you a right to direct a business that sells your personal information
 
 You also have the right not to be discriminated against for exercising any of the rights listed above.
 
-If you are a California resident seeking to exercise your rights under the CCPA or have any questions or concerns, please email us at ceo@pigfunstudio.com. In certain circumstances, you are permitted to use an authorized agent to submit requests on your behalf where (i) you provide sufficient evidence to show that the requestor is an authorized agent with written permission to act on your behalf and (ii) you successfully verify your own identity with us.
+If you are a California resident seeking to exercise your rights under the CCPA or have any questions or concerns, please email us at Contact@PigFunStudio.com. In certain circumstances, you are permitted to use an authorized agent to submit requests on your behalf where (i) you provide sufficient evidence to show that the requestor is an authorized agent with written permission to act on your behalf and (ii) you successfully verify your own identity with us.
 
 We aim to respond to a consumer request for access or deletion within 45 days of receiving that request. If we require more time, we will inform you of the reason and extension period in writing.
 
@@ -221,7 +221,7 @@ Transferring your Personal Data (Otherwise known as Your Right to Data Portabili
 
 Right to Make Complaint: if you consider that our processing of your personal data infringes data protection laws, you have a legal right to lodge a complaint with a supervisory authority responsible for data protection. You may do so in the EU member state of your habitual residence, your place of work or the place of the alleged infringement.
 
-If you have any concerns about the way we process your personal data, you are welcome to contact our data protection officer at ceo@pigfunstudio.com or write to us at the address set forth in the “Contact Us” section. We will look into your request and make good-faith efforts to resolve any concerns you may have.
+If you have any concerns about the way we process your personal data, you are welcome to contact our data protection officer at Contact@PigFunStudio.com or write to us at the address set forth in the “Contact Us” section. We will look into your request and make good-faith efforts to resolve any concerns you may have.
 
 ## SECURITY
 
@@ -233,11 +233,11 @@ Minimum age requirements differ by game and are shown on each game’s app store
 
 We do not knowingly collect Personal Information from children under the age of 13 (and in certain jurisdictions under the age of 16) in violation of applicable law. If we learn that we have collected such Personal Information improperly, we will promptly take steps to delete it. We urge parents to monitor their children’s use of all digital media.
 
-With proper authentication, a parent or legal guardian always has the right to review the Personal Information we may have collected and stored about their child, request deletion of such Personal Information, or refuse to allow further collection or use of such information by PigFun. Please keep in mind that a request to delete such information may limit your or the child’s access to all or a portion of the Services. If you believe that a child under the applicable age threshold might have provided us with Personal Information without your permission, or if you wish to view, request deletion of, or prohibit further collection of information about your child, please contact us at ceo@pigfunstudio.com.
+With proper authentication, a parent or legal guardian always has the right to review the Personal Information we may have collected and stored about their child, request deletion of such Personal Information, or refuse to allow further collection or use of such information by PigFun. Please keep in mind that a request to delete such information may limit your or the child’s access to all or a portion of the Services. If you believe that a child under the applicable age threshold might have provided us with Personal Information without your permission, or if you wish to view, request deletion of, or prohibit further collection of information about your child, please contact us at Contact@PigFunStudio.com.
 
 ## MANAGING YOUR PRIVACY
 
-We keep your data on your behalf and for your benefit. You can correct or delete your account information by following the instructions on the Services or by e-mail at ceo@pigfunstudio.com which you may also access for further assistance and questions regarding the Privacy Policy or for a copy of your account data. If you cancel your account or request us to delete Your Information, PigFun will limit its access to personally identifiable data to perform what is requested by you and will delete information accessible to PigFun within thirty (30) business days.
+We keep your data on your behalf and for your benefit. You can correct or delete your account information by following the instructions on the Services or by e-mail at Contact@PigFunStudio.com which you may also access for further assistance and questions regarding the Privacy Policy or for a copy of your account data. If you cancel your account or request us to delete Your Information, PigFun will limit its access to personally identifiable data to perform what is requested by you and will delete information accessible to PigFun within thirty (30) business days.
 
 ## JURISDICTION
 
@@ -245,16 +245,16 @@ By using the Services, you agree that the handling of your personal information 
 
 ## CHANGES TO THE PRIVACY POLICY
 
-Our security and Privacy Policy are periodically reviewed and enhanced as necessary. This Privacy Policy might change as we update and expand the Services. We will endeavour to notify you of these changes by email/mobile application but will not be liable for any failure to do so. We also encourage you to review this Privacy Policy periodically. If you do not understand any of the terms or conditions of any of our policies, you may inquire regarding the same via email at ceo@pigfunstudio.com. Your continued use of the Services after any change in this Privacy Policy will constitute your acceptance of such change.
+Our security and Privacy Policy are periodically reviewed and enhanced as necessary. This Privacy Policy might change as we update and expand the Services. We will endeavour to notify you of these changes by email/mobile application but will not be liable for any failure to do so. We also encourage you to review this Privacy Policy periodically. If you do not understand any of the terms or conditions of any of our policies, you may inquire regarding the same via email at Contact@PigFunStudio.com. Your continued use of the Services after any change in this Privacy Policy will constitute your acceptance of such change.
 
 ## CONTACT US
 
 PigFun Studio  
 Vinhome Grand Park, Long Binh Ward, Ho Chi Minh City, Viet Nam 700000  
 
-Email: ceo@pigfunstudio.com  
+Email: Contact@PigFunStudio.com  
 
-To request data deletion, please visit our instructions page at /data-deletion-instructions or contact us directly at ceo@pigfunstudio.com.
+To request data deletion, please visit our instructions page at /data-deletion-instructions or contact us directly at Contact@PigFunStudio.com.
 
 ## APPENDIX A – ADVERTISING NETWORKS AND THEIR PARTNERS
 

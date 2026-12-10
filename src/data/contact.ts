@@ -4,7 +4,7 @@ export const contact = {
   description: 'Mail to us — we read every note.',
   companyName: 'PigFun Studio',
   address: 'Vinhome Grand Park, Long Binh Ward, Ho Chi Minh City, Viet Nam 700000',
-  email: 'ceo@pigfunstudio.com',
+  email: 'Contact@PigFunStudio.com',
   emailIsPlaceholder: false,
   ctaLabel: 'Mail to us',
   playCtaLabel: 'Play Now',

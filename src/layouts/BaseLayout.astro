@@ -14,7 +14,7 @@ interface Props {
 const {
   title = `${studio.name} — Original games, our own course`,
   description = studio.positioning,
-  ogImage = '/images/pigfun-logo.png',
+  ogImage = '/images/pigfun/Pigfun_AppIcon.png',
   canonicalPath = Astro.url.pathname,
 } = Astro.props;
 
@@ -32,8 +32,8 @@ const ogImageUrl = new URL(ogImage, site).href;
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
-    <link rel="icon" type="image/png" href="/favicon.png" />
-    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" href="/images/pigfun/Pigfun_Icon.png" />
+    <link rel="apple-touch-icon" href="/images/pigfun/Pigfun_AppIcon.png" />
 
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={studio.name} />

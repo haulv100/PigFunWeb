@@ -102,7 +102,7 @@ By downloading one of our Games, you accept PigFun Terms of Services and our Pri
 
 6.4.2 WE MAY DELETE OR TERMINATE ACCOUNTS THAT ARE INACTIVE (I.E., NOT LOGGED INTO) FOR 360 DAYS.
 
-6.4.3 IF YOU WANT US TO DELETE YOUR ACCOUNT, YOU CAN EMAIL US AT ceo@pigfunstudio.com FOR THAT REQUEST.
+6.4.3 IF YOU WANT US TO DELETE YOUR ACCOUNT, YOU CAN EMAIL US AT Contact@PigFunStudio.com FOR THAT REQUEST.
 
 6.4.4 FACEBOOK DATA DELETE INSTRUCTION
 
@@ -135,7 +135,7 @@ Go to Your Facebook Account’s Setting & Privacy. Click “Setting”.
 
 6.5.2 You own your User Content, but you give PigFun a perpetual and irrevocable (other than as provided below), worldwide, fully paid-up and royalty-free, non-exclusive, license to use your User Content and any modified and derivative works thereof in connection with the Service, including in marketing and promotions. To the extent allowed by applicable laws, you waive any moral rights you may have in any User Content (like the right to be identified as the author of the User Content or the right to object to a certain use of that User Content).
 
-6.5.3 PigFun’s license to your User Content ends when you request deletion of your User Content by emailing the request to ceo@pigfunstudio.com, stating that you no longer want PigFun to use your User Content, with the following exceptions:
+6.5.3 PigFun’s license to your User Content ends when you request deletion of your User Content by emailing the request to Contact@PigFunStudio.com, stating that you no longer want PigFun to use your User Content, with the following exceptions:
 
 (i) User Content submitted in response to PigFun promotions (which will be subject to the terms of the promotion);
 
@@ -293,7 +293,7 @@ https://play.google.com/intl/en-US_us/about/play-terms/index.html
 
 15.6.2 Subscriptions are also subject to additional terms, which can be found at Subscription Terms below.
 
-15.6.3 For customer assistance, please mail ceo@pigfunstudio.com.
+15.6.3 For customer assistance, please mail Contact@PigFunStudio.com.
 
 ## 16. Subscription terms
 
@@ -307,7 +307,7 @@ https://play.google.com/intl/en-US_us/about/play-terms/index.html
 
 16.4 In case the Subscription fee cannot be taken from Your Account due to the absence of monetary funds, invalidity of credit card, or for any other reasons, Your Subscription is automatically cancelled.
 
-16.5 You may cancel at any time by visiting the Subscription setting of Your Account on the platform that games are played on. Alternatively, you can reach our billing support team at ceo@pigfunstudio.com.
+16.5 You may cancel at any time by visiting the Subscription setting of Your Account on the platform that games are played on. Alternatively, you can reach our billing support team at Contact@PigFunStudio.com.
 
 16.6 SUBSCRIPTION PAYMENTS ARE NONREFUNDABLE AND THERE ARE NO REFUNDS OR CREDITS FOR PARTIALLY USED SUBSCRIPTION PERIODS.
 
@@ -427,7 +427,7 @@ The rights granted to you in the Agreement are subject to the following restrict
 
 30.1 We may notify you by posting something on https://pigfun.studio or in the game(s) you play, and sending you an e-mail or using other ways of communicating with you based on the contact information you provide to us.
 
-30.2 You have to give us notice of something according to the Terms, Feature Terms, Community Rules, or our Privacy Policy, the notice must be in writing and addressed to ceo@pigfunstudio.com unless we have provided a more specific method of notifying us.
+30.2 You have to give us notice of something according to the Terms, Feature Terms, Community Rules, or our Privacy Policy, the notice must be in writing and addressed to Contact@PigFunStudio.com unless we have provided a more specific method of notifying us.
 
 30.3 Any attempted notice that does not follow these rules has no legal effect.
 
